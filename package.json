@@ -16,15 +16,15 @@
     "build": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@bitrix24/b24jssdk": "^2.0.0",
-    "express": "^4.19.2",
+    "@bitrix24/b24jssdk": "^2.2.0",
+    "express": "^4.22.3",
     "node-cron": "^3.0.3"
   },
   "devDependencies": {
-    "@types/express": "^4.17.21",
-    "@types/node": "^20.14.0",
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.19.43",
     "@types/node-cron": "^3.0.11",
-    "tsx": "^4.16.0",
-    "typescript": "^5.5.0"
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
   }
 }
